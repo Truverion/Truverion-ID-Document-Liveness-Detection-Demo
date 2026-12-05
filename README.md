@@ -4,6 +4,8 @@
 
 [⬇️ Download Linux SDK engine](https://drive.google.com/file/d/1AeoifTRfU9Ax-q3ixFk3vIlHyboJEHb_/view?usp=sharing) · [📚 Developer documentation](https://docs.truverion.tech) · [✉️ SDK and licensing support](mailto:contact@truverion.tech)
 
+[Quick start](#quick-start) · [API reference](#api-reference)
+
 ## Demo options
 
 | Demo | Use it to | Local address |
@@ -12,6 +14,13 @@
 | 🔌 **FastAPI + Postman** | Submit an ID image as a file or Base64 JSON and inspect the response. | [localhost:9000/docs](http://localhost:9000/docs) |
 
 ## Quick start
+
+Clone the public demo repository and enter the project directory:
+
+```bash
+git clone https://github.com/Truverion/Truverion-ID-Document-Liveness-Detection-Demo.git
+cd Truverion-ID-Document-Liveness-Detection-Demo
+```
 
 1. On Ubuntu 22.04 or later, [download the ID Document Liveness Detection SDK engine](https://drive.google.com/file/d/1AeoifTRfU9Ax-q3ixFk3vIlHyboJEHb_/view?usp=sharing) and put `engine/` and the matching `dependency/` files in the project root.
 2. [Install the runtime and configure the license](#install-on-ubuntu).
