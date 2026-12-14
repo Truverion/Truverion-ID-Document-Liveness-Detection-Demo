@@ -4,9 +4,11 @@
 
 Evaluate a captured identity document for signs of a presentation attack.
 
-## Demo status
+## Download the demo
 
-The replacement Linux sample is pending upload. This branch currently contains the README. For SDK setup and integration guides, see the [Developer documentation](https://docs.truverion.tech).
+[Truverion-ID-Document-Liveness-Detection-Demo.zip](https://drive.google.com/file/d/10QSh2h9P1b0Eio_-DMZXl0hrYWeax4_M/view?usp=sharing)
+
+For SDK setup and integration guides, see the [Developer documentation](https://docs.truverion.tech).
 
 ## Demo walkthrough
 
