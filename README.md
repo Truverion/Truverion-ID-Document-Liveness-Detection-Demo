@@ -4,11 +4,13 @@
 
 Assess an image of an identity document and review the liveness result.
 
-[GitBook guide](https://docs.truverion.tech/id-documents/id-document-liveness-detection-sdk/desktop-and-server/linux/sample-application) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Contact & Support](#contact--support)
-
 ## Download the demo
 
-[Truverion-ID-Document-Liveness-Detection-Demo.zip](https://drive.google.com/file/d/10QSh2h9P1b0Eio_-DMZXl0hrYWeax4_M/view?usp=sharing)
+**[Truverion-ID-Document-Liveness-Detection-Demo.zip](https://drive.google.com/file/d/10QSh2h9P1b0Eio_-DMZXl0hrYWeax4_M/view?usp=sharing)**
+
+Extract the ZIP and follow the setup steps below for Linux.
+
+[Platform guide](https://docs.truverion.tech/id-documents/id-document-liveness-detection-sdk/desktop-and-server/linux/sample-application) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
 ## Features
 
@@ -37,7 +39,7 @@ chmod +x install.sh run_all.sh
 
 Run the installer as your regular user with sudo available. It creates a project-local `.venv`. Create that environment on the destination device if you move the demo to a new machine.
 
-Use the hardware ID to request an offline license, then save the issued `license.txt` beside `run_all.sh`. For online activation, set `LICENSE_KEY` in the launch terminal. `-h` is also accepted.
+Use the hardware ID to request an offline license, then save the issued `license.txt` beside `run_all.sh`. Truverion provides offline licenses for Linux demos. `-h` is also accepted.
 
 ## Sample application
 
@@ -61,7 +63,7 @@ Upload or capture an ID image and review the result. FastAPI provides `POST /api
 ## Troubleshooting
 
 - **Python cannot start after moving the demo.** Move the copied `.venv` aside and run `./install.sh` in the extracted project on the destination machine.
-- **SDK activation fails.** Confirm the license matches the target device and that the launch terminal has the intended license configuration.
+- **SDK activation fails.** Confirm the license matches the target device and that `license.txt` is beside `run_all.sh`.
 - **Native SDK fails to load.** If the native worker cannot start, check that the engine, model files, and dependency libraries came from the same SDK package.
 
 ## Contact & Support
