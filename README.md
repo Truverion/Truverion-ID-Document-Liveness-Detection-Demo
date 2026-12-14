@@ -8,7 +8,9 @@ Assess an image of an identity document and review the liveness result.
 
 **[Truverion-ID-Document-Liveness-Detection-Demo.zip](https://drive.google.com/file/d/10QSh2h9P1b0Eio_-DMZXl0hrYWeax4_M/view?usp=sharing)**
 
-Extract the ZIP and follow the setup steps below for Linux.
+This link opens the runnable project ZIP for Linux. GitHub’s **Code → Download ZIP** downloads the README and its images. If Drive asks for access, [contact Truverion](mailto:contact@truverion.tech) with the ZIP filename.
+
+Extract the project ZIP and follow the [setup instructions](#setup).
 
 [Platform guide](https://docs.truverion.tech/id-documents/id-document-liveness-detection-sdk/desktop-and-server/linux/sample-application) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
