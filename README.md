@@ -1,8 +1,12 @@
 <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 
-# ID Document Liveness Detection for Linux
+# ID Document Liveness Detection SDK for Linux
 
-Assess an image of an identity document and review the liveness result.
+Truverion ID Document Liveness Detection SDK for Linux provides document anti-spoofing capabilities for digital identity verification, remote customer onboarding and eKYC applications.
+
+Assess identity document images for presentation attacks involving printed copies and screen replays using offline processing and on-premises deployment.
+
+[ID Document Liveness Detection SDK](https://truverion.tech/id-document-liveness-detection-sdk/) · [Developer Documentation](https://docs.truverion.tech/id-documents/id-document-liveness-detection-sdk) · [Request a Free Trial](https://truverion.tech/contact-us/)
 
 ## Download the demo
 
@@ -15,9 +19,18 @@ Demo downloads are available by request.
 
 ## Features
 
-- Streamlit interface for trying the workflow with sample inputs.
-- FastAPI service with interactive documentation and a health endpoint.
-- Native SDK setup and hardware ID lookup for offline licensing.
+- ID document liveness detection
+- Document anti-spoofing
+- Presentation attack detection
+- Printed document copy detection
+- Screen replay detection
+- Document liveness result analysis
+- Offline document processing
+- On-premises deployment
+- Python integration
+- Streamlit demonstration interface
+- FastAPI REST endpoint
+- Hardware-based offline license activation
 
 ## Requirements
 
@@ -66,6 +79,18 @@ Upload or capture an ID image and review the result. FastAPI provides `POST /api
 - **Python cannot start after moving the demo.** Move the copied `.venv` aside and run `./install.sh` in the extracted project on the destination machine.
 - **SDK activation fails.** Confirm the license matches the target device and that `license.txt` is beside `run_all.sh`.
 - **Native SDK fails to load.** If the native worker cannot start, check that the engine, model files, and dependency libraries came from the same SDK package.
+
+## Licensing and Evaluation
+
+The Truverion ID Document Liveness Detection SDK is available for evaluation and commercial deployment.
+
+- 30-day free evaluation license
+- Perpetual commercial license
+- One-time payment
+- Unlimited document liveness checks within licensed deployments
+- No per-verification fees
+
+[View Pricing and Licensing](https://truverion.tech/pricing/) · [Request a Free Trial](https://truverion.tech/contact-us/)
 
 ## Contact & Support
 
