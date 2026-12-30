@@ -1,4 +1,7 @@
-<img src="assets/truverion-logo.svg" alt="Truverion" width="240">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Truverion/.github/c2adb4bb4ab4314185fb13701be2771d1ad6f2c1/profile/assets/truverion-logo-dark.svg">
+  <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
+</picture>
 
 # ID Document Liveness Detection SDK for Linux
 
@@ -31,6 +34,43 @@ Demo downloads are available by request.
 - Streamlit demonstration interface
 - FastAPI REST endpoint
 - Hardware-based offline license activation
+
+## How ID Document Liveness Detection Works
+
+OCR can read a passport number from a picture displayed on a phone. Document liveness detection checks the capture for signs of a screen replay, printed copy, or portrait replacement. A readable document can still fail this check.
+
+### Document Recognition vs. Document Liveness Detection
+
+| Capability | Document Recognition | Document Liveness Detection |
+|---|---|---|
+| Primary purpose | Extract identity data | Assess document presentation |
+| Technology | OCR and computer vision | AI-based anti-spoofing |
+| Output | Structured document data | Liveness assessment |
+| Screen replay detection | Outside its primary scope | Supported |
+| Printed copy detection | Outside its primary scope | Supported |
+| Offline deployment | Supported | Supported |
+
+### Recommended Identity Verification Workflow
+
+1. Capture an identity document.
+2. Assess document liveness.
+3. Extract document fields with the [Linux OCR demo](https://github.com/Truverion/Truverion-ID-Document-Recognition-Demo).
+4. Capture a selfie and [assess facial liveness](https://github.com/Truverion/Truverion-Face-Liveness-Detection-Demo).
+5. [Compare the selfie with the document portrait](https://github.com/Truverion/Truverion-Face-Recognition-Demo).
+6. Apply the application's verification policy.
+
+A successful document liveness check alone does not
+establish document authenticity.
+
+### Related SDKs
+
+- [ID Document Recognition SDK](https://truverion.tech/id-document-recognition-sdk/)
+- [Face Recognition SDK](https://truverion.tech/face-recognition-sdk/)
+- [Face Liveness Detection SDK](https://truverion.tech/face-liveness-detection-sdk/)
+
+### Technical Resources
+
+- [Can a Genuine ID Fail a Document Liveness Check?](https://truverion.tech/blogs/genuine-id-fail-document-liveness-check/)
 
 ## Requirements
 
@@ -68,7 +108,9 @@ Upload or capture an ID image and review the result. FastAPI provides `POST /api
 
 ### Walkthrough
 
-![Postman document liveness](assets/postman-document-liveness.webp)
+For local testing, send `POST http://127.0.0.1:9000/api/v1/check`. Use this loopback address in place of `0.0.0.0` shown in Postman. The screenshot uses `/process_image`, an alias for the same upload handler.
+
+![Document liveness upload and integrity scores in Postman](assets/postman-document-liveness.webp)
 
 ![Streamlit document input](assets/streamlit-document-input.webp)
 
