@@ -5,11 +5,11 @@
 
 # ID Document Liveness Detection SDK for Linux
 
-Truverion ID Document Liveness Detection SDK for Linux provides document anti-spoofing capabilities for digital identity verification, remote customer onboarding and eKYC applications.
+Use Truverion’s document anti-spoofing SDK to check an ID capture for signs of a screen replay, a printed copy, or portrait replacement. The Linux demo runs offline and reports a separate integrity score for each check.
 
-Assess identity document images for presentation attacks involving printed copies and screen replays using offline processing and on-premises deployment.
+Review a sample in Streamlit or use the local FastAPI service to add document presentation attack detection to an eKYC workflow on your own infrastructure.
 
-[ID Document Liveness Detection SDK](https://truverion.tech/id-document-liveness-detection-sdk/) · [Developer Documentation](https://docs.truverion.tech/id-documents/id-document-liveness-detection-sdk) · [Request a Free Trial](https://truverion.tech/contact-us/)
+[ID Document Liveness Detection SDK](https://truverion.tech/id-document-liveness-detection-sdk/) · [Linux Document Liveness API](https://docs.truverion.tech/id-documents/id-document-liveness-detection-sdk/desktop-and-server/linux/api-reference) · [Request a Free Trial](https://truverion.tech/contact-us/)
 
 ## Download the demo
 
@@ -121,6 +121,10 @@ For local testing, send `POST http://127.0.0.1:9000/api/v1/check`. Use this loop
 - **Python cannot start after moving the demo.** Move the copied `.venv` aside and run `./install.sh` in the extracted project on the destination machine.
 - **SDK activation fails.** Confirm the license matches the target device and that `license.txt` is beside `run_all.sh`.
 - **Native SDK fails to load.** If the native worker cannot start, check that the engine, model files, and dependency libraries came from the same SDK package.
+
+## When should I retry a document liveness check?
+
+If the document is cropped, blurred, or obscured by glare, capture it again with all four corners visible. Keep a failed capture separate from a decision about document authenticity. Review repeated failures according to your verification policy.
 
 ## Licensing and Evaluation
 
